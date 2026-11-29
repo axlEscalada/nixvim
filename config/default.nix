@@ -19,5 +19,6 @@ in
       ./keys.nix
       ./sets.nix
       ./treesitter-queries.nix
+      ./unfree.nix
     ];
 }
